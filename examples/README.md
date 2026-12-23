@@ -9,6 +9,7 @@ Every Reel made with this kit so far, one folder per Reel, with each version in 
 | [good-morning-chai](good-morning-chai) | **v1-final** | Kettle, sunrise window, the pour, the steam heart, the sparrow. |
 | [one-flower](one-flower) | v1, **v2-final** | v2: a richer rose and the "Grown slowly, just for you." line. |
 | [of-all-the-stars](of-all-the-stars) | **v1-final** | The first Reel made with the template. |
+| [aurora-sky](aurora-sky) | v1, **v2-final** | Bonus, made with a Python renderer (in `code/`), not the Remotion template. v1: three separate shots. v2: one continuous camera move, ribbons arrive one by one, title and end cards. |
 | [readme-prompt-test](readme-prompt-test) | test | Made by following the README prompt alone, to check that a new user gets a working Reel. |
 
 Each folder has a `PROMPTS.md` with the requests and feedback behind every version, and the main Reels have a `cover.jpg`.
