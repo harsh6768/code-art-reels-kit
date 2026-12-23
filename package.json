@@ -1,0 +1,23 @@
+{
+  "name": "code-art-reels-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Code-art Reels: code types at the bottom, a detailed scene made of text characters plays on top. Remotion template and AI skill.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts",
+    "still": "remotion still src/index.ts",
+    "check": "node tools/check.mjs",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/google-fonts": "4.0.549",
+    "@types/react": "^19.3.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.549",
+    "typescript": "^5.9.3"
+  }
+}
