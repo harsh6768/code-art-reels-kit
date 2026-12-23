@@ -4,9 +4,15 @@ Make 15-second looping Reels where code types at the bottom and a detailed scene
 
 Everything is drawn by code. There is no footage, no stock images and no AI video, so there is nothing to license and nothing to pay for.
 
-![Three example Reels: a close-up of eyes with a heart in the pupil, a kid under a tree by a frozen waterfall with aurora, a steel tumbler of chai with steam shaped like a heart](docs/examples.webp)
+| Eyes | Solitude | Good morning chai |
+|---|---|---|
+| ![Eyes Reel: both eyes open, the camera zooms into one eye and the light makes a heart in the pupil](docs/eyes.gif) | ![Solitude Reel: a kid alone under a bare tree by a frozen waterfall, aurora above](docs/solitude.gif) | ![Good morning chai Reel: a kettle, a sunrise window, chai poured into a steel tumbler, steam shaped like a heart](docs/good-morning-chai.gif) |
 
-![The eyes Reel playing](docs/eyes-preview.gif)
+| One flower | Of all the stars |
+|---|---|
+| ![One flower Reel: a seed drops into a pot and a rose blooms](docs/one-flower.gif) | ![Of all the stars Reel: stars gather into a heart and burst](docs/of-all-the-stars.gif) |
+
+Every video we made with this kit, including the early versions, is in [`examples/`](examples), one folder per Reel. The previews above show only the picture; the full videos also show the code typing below it.
 
 ## What you need for a fresh start
 
@@ -57,25 +63,24 @@ When the tool asks to run `npx remotion` or `node`, allow it. That is how the vi
 
 ## Example prompts
 
-These made the three Reels above, and they are included as examples you can render:
+Each of these made the Reel in the same row, and each Reel is included in the kit, so you can render it yourself and compare.
+
+| Prompt | Result | Render it |
+|---|---|---|
+| `/code-art-reel eyes only, a grown woman, natural cute eyes, the camera slides across them and zooms into one eye where the light makes a heart. Line: "I'd know these eyes in any language."` | [examples/eyes/v5-final.mp4](examples/eyes/v5-final.mp4) | `npx remotion render src/index.ts Eyes out/eyes.mp4` |
+| `/code-art-reel solitude: a kid alone under a bare tree on a snowy night, a frozen waterfall and river, aurora above the waterfall, a lantern. Wide, push-in, low angle from behind, a snowflake landing on a mitten. Line: "Some nights, the quiet is enough."` | [examples/solitude/v4-final.mp4](examples/solitude/v4-final.mp4) | `npx remotion render src/index.ts Solitude out/solitude.mp4` |
+| `/code-art-reel good morning chai: a kettle whistles, a sunrise window with rooftops and a marigold, chai poured from high into a steel tumbler, the steam curls into a heart, a sparrow sips and flies off. Line: "Good morning, you."` | [examples/good-morning-chai/v1-final.mp4](examples/good-morning-chai/v1-final.mp4) | `npx remotion render src/index.ts MorningChai out/chai.mp4` |
+| `/code-art-reel one flower for you: a seed drops into a pot, code rain waters it, a rose blooms` | [examples/one-flower/v2-final.mp4](examples/one-flower/v2-final.mp4) | `npx remotion render src/index.ts OneFlower out/flower.mp4` |
+| `/code-art-reel of all the stars: a shooting star, then stars gather into a heart and burst` | [examples/of-all-the-stars/v1-final.mp4](examples/of-all-the-stars/v1-final.mp4) | `npx remotion render src/index.ts OfAllTheStars out/stars.mp4` |
+
+Feedback works too. These are the changes we asked for on the way to the final versions, and the earlier versions are in each example folder:
 
 ```
-/code-art-reel eyes only, a grown woman, natural cute eyes, the camera slides across
-them and zooms into one eye where the light makes a heart. Line: "I'd know these eyes
-in any language."
-```
-
-```
-/code-art-reel solitude: a kid alone under a bare tree on a snowy night, a frozen
-waterfall and river, aurora above the waterfall, a lantern. Wide, push-in, low angle
-from behind, close-up of a snowflake landing on a mitten. Line: "Some nights, the
-quiet is enough."
-```
-
-```
-/code-art-reel good morning chai: a kettle whistles, a sunrise window with rooftops and
-a marigold, chai poured from high into a steel tumbler, the steam curls into a heart,
-a sparrow sips and flies off. Line: "Good morning, you."
+the visuals look faded, the scene should be visible clearly
+the boy doesn't have detailing, make changes again
+can we have aurora lights above the waterfall
+I want only eyes, no background, a grown woman's face, natural cute eyes
+let's focus on the eyes only now
 ```
 
 More ideas to try:
