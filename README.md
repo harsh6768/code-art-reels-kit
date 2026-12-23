@@ -8,11 +8,11 @@ Everything is drawn by code. There is no footage, no stock images and no AI vide
 |---|---|---|
 | ![Eyes Reel: both eyes open, the camera zooms into one eye and the light makes a heart in the pupil](docs/eyes.gif) | ![Solitude Reel: a kid alone under a bare tree by a frozen waterfall, aurora above](docs/solitude.gif) | ![Good morning chai Reel: a kettle, a sunrise window, chai poured into a steel tumbler, steam shaped like a heart](docs/good-morning-chai.gif) |
 
-| One flower | Of all the stars | Aurora sky (Python, bonus) |
-|---|---|---|
-| ![One flower Reel: a seed drops into a pot and a rose blooms](docs/one-flower.gif) | ![Of all the stars Reel: stars gather into a heart and burst](docs/of-all-the-stars.gif) | ![Aurora sky Reel: realistic aurora ribbons over a snowy cabin, the camera tilts up into the sky](docs/aurora-sky.gif) |
+| One flower | Of all the stars | Aurora sky (Python, bonus) | Under the same sky (3D, bonus) |
+|---|---|---|---|
+| ![One flower Reel: a seed drops into a pot and a rose blooms](docs/one-flower.gif) | ![Of all the stars Reel: stars gather into a heart and burst](docs/of-all-the-stars.gif) | ![Aurora sky Reel: realistic aurora ribbons over a snowy cabin, the camera tilts up into the sky](docs/aurora-sky.gif) | ![Under the same sky Reel: two people with lanterns meet in the snow and kiss under the aurora](docs/under-the-same-sky.gif) |
 
-Every video we made with this kit, including the early versions, is in [`examples/`](examples), one folder per Reel. The aurora sky is a bonus: a realistic sky drawn by a Python renderer instead of the Remotion template, with its code and steps in [examples/aurora-sky](examples/aurora-sky/PROMPTS.md). The previews above show only the picture; the full videos also show the code typing below it.
+Every video we made with this kit, including the early versions, is in [`examples/`](examples), one folder per Reel. Two bonus Reels were made without the Remotion template: the aurora sky, drawn by a Python renderer ([examples/aurora-sky](examples/aurora-sky/PROMPTS.md)), and the couple kiss "Under the same sky", with 3D people rendered in Blender over that sky ([examples/under-the-same-sky](examples/under-the-same-sky/PROMPTS.md)). Their code and steps are in their folders. The previews above show only the picture; the full videos also show the code typing below it.
 
 ## What you need for a fresh start
 
