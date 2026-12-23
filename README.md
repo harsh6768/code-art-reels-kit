@@ -16,6 +16,9 @@ Every video we made with this kit, including the early versions, is in [`example
 
 ## What you need for a fresh start
 
+Nothing installed yet? Follow **[Start from zero](docs/START-FROM-ZERO.md)**, which covers installing Node.js, git, an AI tool and Remotion on Mac, Windows and Linux.
+
+
 - **Node.js 18 or newer.** Get the LTS version from [nodejs.org](https://nodejs.org). Check with `node -v`.
 - **An AI tool that can run commands**: Claude Code, Cursor, GitHub Copilot (agent mode), Codex, Gemini CLI, Windsurf or OpenCode. You can also use the kit by hand without one.
 - **Internet the first time.** The first render downloads Remotion's own headless Chrome (about 100 MB), and the fonts load from Google Fonts.
@@ -72,6 +75,8 @@ Each of these made the Reel in the same row, and each Reel is included in the ki
 | `/code-art-reel good morning chai: a kettle whistles, a sunrise window with rooftops and a marigold, chai poured from high into a steel tumbler, the steam curls into a heart, a sparrow sips and flies off. Line: "Good morning, you."` | [examples/good-morning-chai/v1-final.mp4](examples/good-morning-chai/v1-final.mp4) | `npx remotion render src/index.ts MorningChai out/chai.mp4` |
 | `/code-art-reel one flower for you: a seed drops into a pot, code rain waters it, a rose blooms` | [examples/one-flower/v2-final.mp4](examples/one-flower/v2-final.mp4) | `npx remotion render src/index.ts OneFlower out/flower.mp4` |
 | `/code-art-reel of all the stars: a shooting star, then stars gather into a heart and burst` | [examples/of-all-the-stars/v1-final.mp4](examples/of-all-the-stars/v1-final.mp4) | `npx remotion render src/index.ts OfAllTheStars out/stars.mp4` |
+
+The requests and every round of feedback behind each Reel are in its folder as `PROMPTS.md`, for example [examples/eyes/PROMPTS.md](examples/eyes/PROMPTS.md).
 
 Feedback works too. These are the changes we asked for on the way to the final versions, and the earlier versions are in each example folder:
 

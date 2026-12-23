@@ -11,4 +11,4 @@ Every Reel made with this kit so far, one folder per Reel, with each version in 
 | [of-all-the-stars](of-all-the-stars) | **v1-final** | The first Reel made with the template. |
 | [readme-prompt-test](readme-prompt-test) | test | Made by following the README prompt alone, to check that a new user gets a working Reel. |
 
-Covers for the three main Reels are in their folders as `cover.jpg`.
+Each folder has a `PROMPTS.md` with the requests and feedback behind every version, and the main Reels have a `cover.jpg`.
